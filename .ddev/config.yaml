@@ -1,6 +1,6 @@
 name: fever
 type: php
-php_version: "8.5"
+php_version: "8.6"
 composer_version: "2"
 webserver_type: apache-fpm
 database:
