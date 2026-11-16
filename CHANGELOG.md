@@ -4,7 +4,7 @@ This document contains the full history of Fever.
 
 Note that this repository's codebase only contains a copy of v1.39 and onwards.
 
-## Unreleased
+## v1.45 (2026-11-09)
 
 - Improve request timeout in `infiniterator()` method (#5):
   - Alter `$REQUEST_TIMEOUT` to be based on the remaining execution time at each iteration instead of once before iteration.
